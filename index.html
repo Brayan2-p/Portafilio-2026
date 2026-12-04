@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ✏️ CAMBIA: tu nombre en la descripción y en el título de la pestaña -->
+  <meta name="description" content="Professional portfolio of Brayan Vega, Senior at Programa ¡Supérate!">
+  <title>Brayan Vega | Portfolio</title>
+  <!-- Fuentes de Google Fonts. Puedes cambiarlas en fonts.google.com -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- =============================================================
+       PLANTILLA · THE FIFTH STAR · SENIORS 2026
+       Busca los comentarios que dicen ✏️ CAMBIA y reemplaza
+       el texto de ejemplo por tu información real, en inglés.
+       Todo lo que ves de "Alex Rivera" es un EJEMPLO.
+       ============================================================= -->
+
+  <header>
+    <nav class="contenedor" aria-label="Sections">
+      <!-- ✏️ CAMBIA: tu nombre -->
+      <a href="#home" class="logo">Brayan<span>.</span></a>
+      <button id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+      <!-- El menú: cada enlace lleva al id de una sección. No lo cambies. -->
+      <ul id="menu">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#journey">My Journey</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#python">Python Projects</a></li>
+        <li><a href="#web">Web Development</a></li>
+        <li><a href="#expotech">Expo Tech</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= 1. HOME ================= -->
+    <section id="home">
+      <div class="contenedor home">
+        <!-- ✏️ CAMBIA: guarda tu foto en img/profile.jpg y usa esta línea:
+             <img class="foto" src="img/profile.jpg" alt="Photo of Alex Rivera">
+             Si no tienes foto autorizada, deja tus iniciales en el círculo. -->
+        <img class="foto" src="img/profile/Foto_Me.jpeg" alt="Photo of Brayan Vega">
+        <div>
+          <p class="estrellas" aria-label="Five stars">★ ★ ★ ★ ★</p>
+          <p class="etiqueta">The Fifth Star · Seniors 2026</p>
+          <!-- ✏️ CAMBIA: tu nombre y tu aspiración profesional -->
+          <h1>Brayan Vega</h1>
+          <p class="rol">Future Enginner of Software · Senior at Programa ¡Supérate!</p>
+          <div class="botones">
+            <a class="btn" href="#python">See my projects</a>
+            <!-- ✏️ CAMBIA: tu usuario de GitHub y de LinkedIn -->
+            <a class="btn borde" href="https://github.com/Brayan2-p" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn borde" href="https://www.linkedin.com/in/vegabrayan" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. ABOUT ME ================= -->
+    <section id="about">
+      <div class="contenedor">
+        <p class="etiqueta">About Me</p>
+        <!-- ✏️ CAMBIA: un título que te describa -->
+        <h2>I like work efficiently</h2>
+        <div class="texto">
+          <!-- ✏️ CAMBIA: 3 o 4 líneas sobre ti: intereses, fortalezas y qué quieres estudiar -->
+          <p>I am a senior student at Programa ¡Supérate! in Panama. I enjoy to learn languages, and I like to learn more and more about the technology and their uses in the daily life.</p>
+          <p>My strengths are the punctuality and learning new tools.</p>
+          <p><strong>My goal:</strong> to study Software Engineering and work as a software architec.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. MY ¡SUPÉRATE! JOURNEY ================= -->
+    <section id="journey">
+      <div class="contenedor">
+        <p class="etiqueta">My ¡Supérate! Journey</p>
+        <h2>Three years, three stages</h2>
+        <div class="linea">
+          <!-- ✏️ CAMBIA: qué aprendiste y construiste en cada año -->
+          <article class="puesto">
+            <p class="fecha">2024 · 10th grade</p>
+            <h3>Freshman</h3>
+            <ul><li>I learned office tools, wrote my first programs and made my first website in HTML.</li></ul>
+          </article>
+          <article class="puesto">
+            <p class="fecha">2025 · 11th grade</p>
+            <h3>Junior</h3>
+            <ul><li>I practiced with simulators to learn excell basic, I programmed in Python and built my first aplication.</li></ul>
+          </article>
+          <article class="puesto">
+            <p class="fecha">2026 · 12th grade</p>
+            <h3>Senior</h3>
+            <ul>
+              <li>I programmed in Python and used AI in Databricks.</li>
+              <li>I analyzed real data with Power BI.</li>
+              <li>I learn how to work with a database (Supabase).</li>
+              <li>I presented my project at Expo Tech.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. TECHNICAL SKILLS ================= -->
+    <section id="skills">
+      <div class="contenedor">
+        <p class="etiqueta">Technical Skills</p>
+        <h2>What I work with</h2>
+        <!-- ✏️ CAMBIA: pon SOLO lo que de verdad sabes usar. Cada <li> es una etiqueta. -->
+        <div class="grupos">
+          <div>
+            <h3>Programming</h3>
+            <ul class="chips"><li>Python</li><li>Object-Oriented Programming</li></ul>
+          </div>
+          <div>
+            <h3>Web Development</h3>
+            <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li></ul>
+          </div>
+          <div>
+            <h3>Data Analysis</h3>
+            <ul class="chips"><li>Excel</li><li>Power BI</li><li>DAX</li></ul>
+          </div>
+          <div>
+            <h3>Soft Skills</h3>
+            <ul class="chips"><li>Teamwork</li><li>punctuality</li><li>Responsibility</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. CERTIFICATIONS ================= -->
+    <section id="certifications">
+      <div class="contenedor">
+        <p class="etiqueta">Certifications</p>
+        <h2>Certifications</h2>
+        <div class="rejilla">
+          <!-- ✏️ CAMBIA: una tarjeta por certificación.
+               Guarda la insignia en img/certifications/ y cambia el <div class="insignia"> por:
+               <img class="insignia" src="img/certifications/mo-211.png" alt="Excel Expert badge">
+               Copia el enlace de verificación desde Credly o Microsoft Learn. -->
+          <article class="card cert">
+            <div>
+              <h3>Microsoft Excel Expert (MO-211)</h3>
+              <p class="entidad">Microsoft · 2026</p>
+              <img class="insignia" src="img/certifications/insignia.png" alt="Excel Expet badge">
+              <a class="link" href="https://www.credly.com/badges/181fd559-4fc0-46f9-a7b4-44c7746980bf/public_url" target="_blank" rel="noopener">Verify credential ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. PYTHON PROJECTS ================= -->
+    <section id="python">
+      <div class="contenedor">
+        <p class="etiqueta">Python Projects</p>
+        <h2>Programming and Data Analysis</h2>
+        <div class="rejilla">
+          <!-- ✏️ CAMBIA: una tarjeta (<article>) por proyecto. Copia y pega la tarjeta para agregar otro.
+               Guarda la captura en img/projects/ y cambia el <div class="captura vacia"> por:
+               <img class="captura" src="img/projects/nombre.png" alt="Screenshot of ..."> -->
+          <article class="card">
+            <image class="captura" src="img/projects/poked.png" alt="pokedex_image">
+            <p class="tipo">Python · 2026</p>
+            <h3>Pokedex Ai Practice</h3>
+            <p><strong>Problem:</strong> Sometimes we think, how a pokedex work and how we can improve it with Ai.</p>
+            <p><strong>Solution:</strong> a Python program that saves a determinated pokemon that we input and features that makes a better interaction.</p>
+            <p class="yo"><strong>My contribution:</strong> I programmed all the programm.</p>
+            <p><strong>What I learned:</strong> how to introduce and manage an Ai in a pro.</p>
+            <p class="tags">Python · OOP</p>
+            <div class="acciones">
+              <!-- ✏️ CAMBIA: enlace al repositorio del proyecto -->
+              <a class="mini borde" href="https://github.com/Brayan2-p/Second-Book" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <image class="captura" src="img/projects/ayuda social.png" alt="ayuda_social">
+            <p class="tipo">Data analysis · 2026</p>
+            <h3>Social Aid in Panama City</h3>
+            <p><strong>Problem:</strong> where does the social aid of the Mayor's Office of Panama go?</p>
+            <p><strong>Solution:</strong> a Power BI dashboard with a map, built with real open data.</p>
+            <p class="yo"><strong>My contribution:</strong> I cleaned six Excel files, created DAX measures and designed the map page.</p>
+            <p><strong>What I learned:</strong> real data always needs cleaning before it can be analyzed.</p>
+            <p class="tags">Power BI · Power Query · DAX</p>
+            <div class="acciones">
+              <a class="mini borde" href="https://github.com/Brayan2-p/Second-Book" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. WEB DEVELOPMENT ================= -->
+    <section id="web">
+      <div class="contenedor">
+        <p class="etiqueta">Web Development</p>
+        <h2>Web Projects</h2>
+        <div class="rejilla">
+          <!-- ✏️ CAMBIA: tus proyectos con HTML, CSS, JavaScript o Supabase -->
+          <article class="card">
+            <image class="captura" src="img/projects/second book.png" alt="second_Book">
+            <p class="tipo">Website · 2026</p>
+            <h3>Book Exchange</h3>
+            <p><strong>Problem:</strong> Our community does not use their books while another persons need this same books.</p>
+            <p><strong>Solution:</strong> a web page connected to exchangers and donnate people that upload a photo of their books and do a match each others.</p>
+            <p class="yo"><strong>My contribution:</strong> I created, designed and connect the website and programmed it. I help to created some areas of the frontend and backend of the website.</p>
+            <p><strong>What I learned:</strong> how a website connects to a different people.</p>
+            <p class="tags">HTML · CSS · JavaScript</p>
+            <div class="acciones">
+              <!-- ✏️ CAMBIA: "Live demo" solo si el proyecto está publicado -->
+              <a class="mini" href="#" target="_blank" rel="noopener">Live demo</a>
+              <a class="mini borde" href="https://github.com/Brayan2-p/Second-Book" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. EXPO TECH ================= -->
+    <section id="expotech">
+      <div class="contenedor">
+        <p class="etiqueta">Expo Tech</p>
+        <h2>Expo Tech</h2>
+        <!-- ✏️ CAMBIA: tu proyecto de Expo Tech. Pide permiso antes de publicar fotos donde salgan compañeros. -->
+        <article class="card" style="max-width: 50ch;">
+          <image class="captura" src="img/projects/Doppy Logo Ideas (Logos).png" alt="doopy" ">
+          <h3>Doopy</h3>
+          <p><strong>Problem:</strong>Our community lost or damage by accident the register about their pets.</p>
+          <p><strong>Solution:</strong> a prototype that shows a simple way to keep safe your data any time any where.</p>
+          <p><strong>My role:</strong> programmer and data administrator. I wrote the code of the data base. Moreover, I helped in the creation of any screens of the webapp.</p>
+          <p><strong>Technologies:</strong> JavaScrypt, HTML, CSS.</p>
+          <p><strong>What I learned:</strong> to research out of the box at the moment to have a problem.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= 9. ACHIEVEMENTS ================= -->
+    <section id="achievements">
+      <div class="contenedor">
+        <p class="etiqueta">Achievements</p>
+        <h2>Achievements and Values in Action</h2>
+        <!-- ✏️ CAMBIA: insignias, reconocimientos, capacitaciones o servicio comunitario.
+             Cuenta una experiencia real en 2 o 3 líneas. -->
+        <div class="historias">
+          <div class="historia">
+            <h3>Peer tutor</h3>
+            <p>I helped different classmates with mathematics, before exams and tests. Explaining with easy methods helped me to understand differents areas of the maths that before I'd not view before.</p>
+          </div>
+          <div class="historia">
+            <h3>Community clean-up day</h3>
+            <p>I volunteered with my ¡Supérate! group to clean a park in the distric of Kuna Nega.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 10. CONTACT ================= -->
+    <section id="contact">
+      <div class="contenedor">
+        <p class="etiqueta">Contact</p>
+        <h2>Let's connect</h2>
+        <!-- ✏️ CAMBIA: solo correo profesional y enlaces.
+             NUNCA pongas tu cédula, dirección, teléfono ni fecha de nacimiento. -->
+        <div class="contacto">
+          <div class="dato"><span>Email</span><span>brayan.vega.ifn24@gmail.com</span></div>
+          <div class="dato"><span>GitHub</span><a href="https://github.com/Brayan2-p" target="_blank" rel="noopener">github.com/Brayan2-p ↗</a></div>
+          <div class="dato"><span>LinkedIn</span><a href="https://www.linkedin.com/in/vegabrayan" target="_blank" rel="noopener">linkedin.com/in/vegabrayan ↗</a></div>
+          <div class="dato"><span>Location</span><span>Panama</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <!-- ✏️ CAMBIA: tu nombre -->
+    <p>© <span id="anio">2026</span> Brayan Vega · The Fifth Star · Programa ¡Supérate!</p>
+    <p class="lema">From learning to professional excellence.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
